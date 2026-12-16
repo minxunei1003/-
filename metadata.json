@@ -1,0 +1,6 @@
+{
+  "name": "康健查核",
+  "description": "AI 樂齡健康守護：提供網路健康謠言查核、藥袋拍照與用藥查詢、衛福部實證資料庫連結，以及大字體善意圖卡製作分享。",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

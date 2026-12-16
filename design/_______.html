@@ -1,0 +1,365 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>如何用藥查核區 — 康健查核</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="18191963a18f69f2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#115237',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2E6B4E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#44664F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C5ECCF',
+        'light-on-secondary-container': '#153723',
+        'light-tertiary': '#693E12',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#845527',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-warning': '#944B00',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDCC5',
+        'light-on-warning-container': '#301400',
+        'light-success': '#006D43',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#92F7BC',
+        'light-on-success-container': '#002111',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1F1B12',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#E1D9CB',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FBF3E4',
+        'light-surface-container': '#F6EDDE',
+        'light-surface-container-high': '#F0E7D9',
+        'light-surface-container-highest': '#EAE1D3',
+        'light-on-surface': '#1F1B12',
+        'light-surface-variant': '#DCE5DC',
+        'light-on-surface-variant': '#404943',
+        'light-outline': '#707972',
+        'light-outline-variant': '#BFC9C1',
+        'light-inverse-surface': '#343026',
+        'light-inverse-on-surface': '#F8F0E1',
+        'light-inverse-primary': '#95D4B1',
+        'dark-primary': '#95D4B1',
+        'dark-on-primary': '#003823',
+        'dark-primary-container': '#2E6B4E',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#AAD0B4',
+        'dark-on-secondary': '#153723',
+        'dark-secondary-container': '#2C4E39',
+        'dark-on-secondary-container': '#C5ECCF',
+        'dark-tertiary': '#F8BA83',
+        'dark-on-tertiary': '#4B2700',
+        'dark-tertiary-container': '#845527',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-warning': '#FFB783',
+        'dark-on-warning': '#4F2500',
+        'dark-warning-container': '#703700',
+        'dark-on-warning-container': '#FFDCC5',
+        'dark-success': '#76DAA2',
+        'dark-on-success': '#003921',
+        'dark-success-container': '#005231',
+        'dark-on-success-container': '#92F7BC',
+        'dark-background': '#16130B',
+        'dark-on-background': '#EAE1D3',
+        'dark-surface': '#16130B',
+        'dark-surface-dim': '#16130B',
+        'dark-surface-bright': '#3D392F',
+        'dark-surface-container-lowest': '#110E06',
+        'dark-surface-container-low': '#1F1B12',
+        'dark-surface-container': '#231F16',
+        'dark-surface-container-high': '#2E2A20',
+        'dark-surface-container-highest': '#39342A',
+        'dark-on-surface': '#EAE1D3',
+        'dark-surface-variant': '#404943',
+        'dark-on-surface-variant': '#BFC9C1',
+        'dark-outline': '#8A938C',
+        'dark-outline-variant': '#404943',
+        'dark-inverse-surface': '#EAE1D3',
+        'dark-inverse-on-surface': '#343026',
+        'dark-inverse-primary': '#2C694D',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '20px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif TC"', 'sans-serif'],
+        'headline': ['"Noto Sans TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Noto+Serif+TC:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-light-surface flex flex-col">
+
+    <!-- Shared Top Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrABia61dyKaY0EwUgRP1fUfNlG_DxJhKPl9XMEVT_k1AR-pRLDuwsulB9Zgy5jKXHrB4hg2PLcELZhC0jRWqUoo79cHnBn0wU3riZiXz_nTH9FSi-9AU5_iJ3SWJNz0KpGl58Il_sNRx-pqGbi6HtYm5Qz3ryUb4yIscM07inGaIGlTKGt0uCFeb_ScfUE8q4T_qAOX2RCt206DnPA6ZJAb_DK2-EXW1TcxbFN6vGpNDBZG" alt="康健查核品牌 Logo" class="w-11 h-11 rounded-md object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="b5236ebc60eb0734===../../images/brand_logo.jpg">
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-display text-title-lg text-light-primary leading-tight">康健查核</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">AI 樂齡健康守護</span>
+        </div>
+      </div>
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="語音朗讀說明" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-surface-container text-light-primary border border-light-outline-variant hover:bg-light-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">volume_up</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-xl pb-28 flex flex-col gap-gutter-xl">
+
+      <!-- Page Title -->
+      <section class="flex flex-col gap-gutter-xs">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">如何用藥查核區</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+          字太小看不清楚嗎？直接拍下藥袋或輸入藥名，馬上告訴您怎麼吃最安全。
+        </p>
+      </section>
+
+      <!-- Interactive Q-Version Kid Companion -->
+      <button type="button" onclick="cycleCompanionTip()" class="w-full text-left rounded-lg bg-light-secondary-container border border-light-outline-variant p-gutter-md flex items-center gap-gutter-md hover:bg-light-surface-variant active:scale-[0.99] transition-transform duration-state-change ease-state-change">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgO-rLC4eN6IzrWoF-fxepewu3MNoyRsBT-kU8ZsN2Ft_49BVm2wtgLJ7U2ivwPyZmCPU0iWVbzPjruT97lX4f_1wbQZWge-oPpSTeTdHgx3QEYmq68KxbkjcnKsDFd3JEQPFNO325F55GC5bh2SDfqiJlOzKl8vDqvHps4oFH3gpxECxcSf0Z7_W1UqRzZzhCt2gUbSFS0uPSGSOagNAo_JmhnxZgp4Ozfazy6S7AlN_T-9Miy5je_P4" alt="Q版健康小幫手" class="w-14 h-14 rounded-md object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="3bd7c02b34204946===../../images/chibi_kid_mascot.jpg">
+        <div class="flex-1 flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">健康小幫手（點我換提醒）</span>
+          <p id="companionTip" data-design-text-token="body-md" class="font-body text-body-md text-light-on-secondary-container text-pretty">
+            藥袋看不清楚嗎？拍張照我幫您找藥品外觀圖！
+          </p>
+        </div>
+      </button>
+
+      <!-- Camera Scan Card + Search Input -->
+      <section class="flex flex-col gap-gutter-md">
+        <!-- Photo Scan Entry -->
+        <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrATvNaJbbhyD57N0q9TCOpw8-7lpgYyy8RNgKwe9jgbfYaDgC987chwKp-xgc-BIWm06VN2SkVVVqquml-78r8rVcIkB_iciKyAF4QQxF7Syt91Hw4jl9PVaSu9muRXbBuskKE3Mat2wuQRkKJic8AJvhXn-grCPuT4PGHreFukVPo2hq83TbBTPp9hY8DZ4NbwAlF0a78es8EbnlL9F8c5fR2S8yIRXALWLdwPVzz7XbRWlt8KYoCisw" alt="藥袋與藥品辨識示意圖" class="w-24 h-16 object-cover rounded shrink-0" data-stitch-original-src="3d93aefe8deced54===../../images/med_guide_pouch.jpg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">拍攝藥袋或藥盒</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">AI 自動辨識藥名與每日劑量</p>
+            </div>
+          </div>
+
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm w-full min-h-14 px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">photo_camera</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">開啟相機拍藥袋辨識</span>
+          </button>
+        </div>
+
+        <!-- Text Search Entry -->
+        <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="w-full flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">或直接輸入藥品名稱</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-gutter-md text-light-primary text-title-lg pointer-events-none" aria-hidden="true">search</span>
+              <input type="search" value="脈優錠 Norvasc 5mg" placeholder="例如：脈優、普拿疼、降血糖藥" aria-describedby="med-search-hint" class="w-full min-h-12 pl-12 pr-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline text-light-on-surface font-body text-body-lg placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary">
+            </div>
+            <span id="med-search-hint" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">支援中文商品名、英文學名或健保代碼</span>
+          </label>
+          <button type="button" onclick="showMedResult()" class="inline-flex items-center justify-center gap-gutter-xs w-full min-h-12 px-gutter-md rounded bg-light-secondary-container text-light-on-secondary-container hover:bg-light-surface-variant active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">image_search</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">查核用藥並顯示藥品圖片</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Medication Detail Card -->
+      <section id="medResultSection" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">用藥安全說明</h2>
+          <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">volume_up</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">語音唸給我聽</span>
+          </button>
+        </div>
+
+        <article id="medResultCard" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md transition-opacity duration-surface-enter ease-surface-enter">
+          <header class="flex items-start justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="self-start inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-success-container text-light-on-success-container">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">verified</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">高血壓常用藥・食藥署核准</span>
+              </span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface mt-gutter-xs">脈優錠 5毫克 (Norvasc)</h3>
+              <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">衛署藥輸字第 021571 號</p>
+            </div>
+          </header>
+
+          <!-- Pill Appearance Image (查核一併顯示藥品外觀圖) -->
+          <div class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBFdaUdQvNdtZXJF9o8-trern4wDGl48cuhjNTkBv1wwHEd1Zb19SBcheSTCXSmLWkmV-qqV38BrLwcCtX56Z2UsbnJ_zIJzY550mXaFb4hApQ20zvUNo5Se7bKpCNKrFglYX7qeRFgtjsHY5Ut8e7CbVdszjJI0GiieIIFHWxclAJYFKYNQXpALvzy23F4v9BIgsQ0YtMJuclpI6FTDw4AqAjgGOprIAOAWj9q0zxnPd7oQAzee5L8r0" alt="脈優錠 5毫克白色八角形藥錠外觀對照圖" class="w-full h-44 object-cover" data-stitch-original-src="355f954ca60988d6===../../images/med_pill_norvasc.jpg">
+            <div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">藥品外觀對照：白色八角形錠劑</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">請核對藥顆形狀</span>
+            </div>
+          </div>
+
+          <!-- Dosage & Timing -->
+          <div class="rounded bg-light-surface-container-low p-gutter-md flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-md text-light-primary shrink-0" aria-hidden="true">schedule</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">每日 1 次，每次 1 顆</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">建議每天固定時間服用（飯前或飯後皆可），請勿自行停藥。</p>
+            </div>
+          </div>
+
+          <!-- Interaction Warning -->
+          <div class="rounded bg-light-warning-container p-gutter-md flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-md text-light-on-warning-container shrink-0" aria-hidden="true">warning</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-warning-container">飲食禁忌提醒</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-warning-container">服用期間請避免大量食用「葡萄柚」或「柚子」，以免血壓降太低造成頭暈。</p>
+            </div>
+          </div>
+
+          <!-- Common Side Effects -->
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">常見可能反應</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              少數人初期會有輕微腳踝水腫或臉部潮紅，起身時請放慢動作；若持續不適請回診告知醫師。
+            </p>
+          </div>
+
+          <!-- Clinic Micro-Education & Safety Reminder -->
+          <div class="rounded bg-light-secondary-container p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-light-on-secondary-container shrink-0" aria-hidden="true">stethoscope</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container">門診銜接提醒</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-secondary-container">
+                切勿因網路傳言擅自停藥。看診或領藥時可直接出示本頁，向醫師或社區藥師確認。
+              </p>
+            </div>
+          </div>
+
+          <!-- Official Drug Database Reference Link -->
+          <a href="https://info.fda.gov.tw/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-gutter-sm min-h-12 px-gutter-md py-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant text-light-primary hover:bg-light-secondary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">查看食藥署藥品許可證原文</span>
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">open_in_new</span>
+          </a>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Shared Bottom Navigation -->
+    <nav aria-label="主要功能導覽" class="fixed bottom-0 left-0 right-0 z-40 bg-light-surface-container-lowest border-t border-light-outline-variant">
+      <div class="max-w-md mx-auto grid grid-cols-4 h-20">
+        <a href="../home-hub/HomeHub.html" class="flex flex-col items-center justify-center gap-1 text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">首頁</span>
+        </a>
+        <a href="../paste-check/PasteCheck.html" class="flex flex-col items-center justify-center gap-1 text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">content_paste_search</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">網路查核</span>
+        </a>
+        <a href="MedCheck.html" aria-current="page" class="flex flex-col items-center justify-center gap-1 text-light-primary bg-light-secondary-container">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">medication</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">用藥查詢</span>
+        </a>
+        <a href="../share-card/ShareCard.html" class="flex flex-col items-center justify-center gap-1 text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">share</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">圖文分享</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    function showMedResult() {
+      const section = document.getElementById('medResultSection');
+      const card = document.getElementById('medResultCard');
+      if (section) {
+        section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+      if (card) {
+        card.style.opacity = '0.4';
+        setTimeout(() => {
+          card.style.opacity = '1';
+        }, 160);
+      }
+    }
+
+    const medTips = [
+      '藥袋看不清楚嗎？拍張照我幫您找藥品外觀圖！',
+      '吃高血壓藥記得不要配葡萄柚或柚子喔！',
+      '看診時可以直接把這頁給醫師或藥師看！'
+    ];
+    let medTipIdx = 0;
+    function cycleCompanionTip() {
+      medTipIdx = (medTipIdx + 1) % medTips.length;
+      document.getElementById('companionTip').textContent = medTips[medTipIdx];
+    }
+  </script>
+
+
+</body></html>

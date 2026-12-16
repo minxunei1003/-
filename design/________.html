@@ -1,0 +1,384 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>專業資料查核專區 — 康健查核</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="18191963a18f69f2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#115237',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2E6B4E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#44664F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C5ECCF',
+        'light-on-secondary-container': '#153723',
+        'light-tertiary': '#693E12',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#845527',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-warning': '#944B00',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDCC5',
+        'light-on-warning-container': '#301400',
+        'light-success': '#006D43',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#92F7BC',
+        'light-on-success-container': '#002111',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1F1B12',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#E1D9CB',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FBF3E4',
+        'light-surface-container': '#F6EDDE',
+        'light-surface-container-high': '#F0E7D9',
+        'light-surface-container-highest': '#EAE1D3',
+        'light-on-surface': '#1F1B12',
+        'light-surface-variant': '#DCE5DC',
+        'light-on-surface-variant': '#404943',
+        'light-outline': '#707972',
+        'light-outline-variant': '#BFC9C1',
+        'light-inverse-surface': '#343026',
+        'light-inverse-on-surface': '#F8F0E1',
+        'light-inverse-primary': '#95D4B1',
+        'dark-primary': '#95D4B1',
+        'dark-on-primary': '#003823',
+        'dark-primary-container': '#2E6B4E',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#AAD0B4',
+        'dark-on-secondary': '#153723',
+        'dark-secondary-container': '#2C4E39',
+        'dark-on-secondary-container': '#C5ECCF',
+        'dark-tertiary': '#F8BA83',
+        'dark-on-tertiary': '#4B2700',
+        'dark-tertiary-container': '#845527',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-warning': '#FFB783',
+        'dark-on-warning': '#4F2500',
+        'dark-warning-container': '#703700',
+        'dark-on-warning-container': '#FFDCC5',
+        'dark-success': '#76DAA2',
+        'dark-on-success': '#003921',
+        'dark-success-container': '#005231',
+        'dark-on-success-container': '#92F7BC',
+        'dark-background': '#16130B',
+        'dark-on-background': '#EAE1D3',
+        'dark-surface': '#16130B',
+        'dark-surface-dim': '#16130B',
+        'dark-surface-bright': '#3D392F',
+        'dark-surface-container-lowest': '#110E06',
+        'dark-surface-container-low': '#1F1B12',
+        'dark-surface-container': '#231F16',
+        'dark-surface-container-high': '#2E2A20',
+        'dark-surface-container-highest': '#39342A',
+        'dark-on-surface': '#EAE1D3',
+        'dark-surface-variant': '#404943',
+        'dark-on-surface-variant': '#BFC9C1',
+        'dark-outline': '#8A938C',
+        'dark-outline-variant': '#404943',
+        'dark-inverse-surface': '#EAE1D3',
+        'dark-inverse-on-surface': '#343026',
+        'dark-inverse-primary': '#2C694D',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '20px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif TC"', 'sans-serif'],
+        'headline': ['"Noto Sans TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Noto+Serif+TC:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-light-surface flex flex-col">
+
+    <!-- Shared Top Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrABia61dyKaY0EwUgRP1fUfNlG_DxJhKPl9XMEVT_k1AR-pRLDuwsulB9Zgy5jKXHrB4hg2PLcELZhC0jRWqUoo79cHnBn0wU3riZiXz_nTH9FSi-9AU5_iJ3SWJNz0KpGl58Il_sNRx-pqGbi6HtYm5Qz3ryUb4yIscM07inGaIGlTKGt0uCFeb_ScfUE8q4T_qAOX2RCt206DnPA6ZJAb_DK2-EXW1TcxbFN6vGpNDBZG" alt="康健查核品牌 Logo" class="w-11 h-11 rounded-md object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="b5236ebc60eb0734===../../images/brand_logo.jpg">
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-display text-title-lg text-light-primary leading-tight">康健查核</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">AI 樂齡健康守護</span>
+        </div>
+      </div>
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="語音朗讀說明" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-surface-container text-light-primary border border-light-outline-variant hover:bg-light-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">volume_up</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-xl pb-28 flex flex-col gap-gutter-xl">
+
+      <!-- Page Title -->
+      <section class="flex flex-col gap-gutter-xs">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">專業資料查核專區</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+          收錄衛福部、食藥署與專業查核機構的實證健康知識，並提供官方網站直達連結。
+        </p>
+      </section>
+
+      <!-- Interactive Q-Version Kid Companion -->
+      <button type="button" onclick="cycleCompanionTip()" class="w-full text-left rounded-lg bg-light-secondary-container border border-light-outline-variant p-gutter-md flex items-center gap-gutter-md hover:bg-light-surface-variant active:scale-[0.99] transition-transform duration-state-change ease-state-change">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgO-rLC4eN6IzrWoF-fxepewu3MNoyRsBT-kU8ZsN2Ft_49BVm2wtgLJ7U2ivwPyZmCPU0iWVbzPjruT97lX4f_1wbQZWge-oPpSTeTdHgx3QEYmq68KxbkjcnKsDFd3JEQPFNO325F55GC5bh2SDfqiJlOzKl8vDqvHps4oFH3gpxECxcSf0Z7_W1UqRzZzhCt2gUbSFS0uPSGSOagNAo_JmhnxZgp4Ozfazy6S7AlN_T-9Miy5je_P4" alt="Q版健康小幫手" class="w-14 h-14 rounded-md object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="3bd7c02b34204946===../../images/chibi_kid_mascot.jpg">
+        <div class="flex-1 flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">健康小幫手（點我換提醒）</span>
+          <p id="companionTip" data-design-text-token="body-md" class="font-body text-body-md text-light-on-secondary-container text-pretty">
+            這裡都是政府與專業查核官網，點開就能看！
+          </p>
+        </div>
+      </button>
+
+      <!-- Search Verified Topics -->
+      <section class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="w-full flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">搜尋實證健康主題</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-gutter-md text-light-primary text-title-lg pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" placeholder="例如：糖尿病飲食、骨質疏鬆、降血脂" aria-describedby="pro-db-hint" class="w-full min-h-12 pl-12 pr-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline text-light-on-surface font-body text-body-lg placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary">
+          </div>
+          <span id="pro-db-hint" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">依疾病、營養或常見偏方關鍵字查詢</span>
+        </label>
+
+        <!-- Category Filter Chips -->
+        <div class="flex flex-wrap gap-gutter-sm">
+          <button type="button" class="min-h-10 px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary">
+            <span data-design-text-token="label-md" class="font-label text-label-md">全部實證</span>
+          </button>
+          <button type="button" class="min-h-10 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-secondary-container">
+            <span data-design-text-token="label-md" class="font-label text-label-md">三高與慢性病</span>
+          </button>
+          <button type="button" class="min-h-10 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-secondary-container">
+            <span data-design-text-token="label-md" class="font-label text-label-md">防癌迷思</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Authoritative Official Websites (專業資料庫參考網址) -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">官方專業資料庫網址</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">點擊開啟官網</span>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-sm">
+          <a href="https://www.hpa.gov.tw/" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-12 h-12 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">account_balance</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">衛生福利部國民健康署</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary">hpa.gov.tw</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">open_in_new</span>
+          </a>
+
+          <a href="https://www.fda.gov.tw/" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-12 h-12 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">medication_liquid</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">食藥署・食藥闢謠專區</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary">fda.gov.tw</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">open_in_new</span>
+          </a>
+
+          <a href="https://health99.hpa.gov.tw/" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-12 h-12 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">健康九九+ 衛教資源網</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary">health99.hpa.gov.tw</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">open_in_new</span>
+          </a>
+
+          <a href="https://tfc-taiwan.org.tw/" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-12 h-12 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">fact_check</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">台灣事實查核中心</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary">tfc-taiwan.org.tw</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">open_in_new</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Verified Encyclopedia Card -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">精選實證解答</h2>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex flex-col gap-gutter-xs">
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="self-start inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-success-container text-light-on-success-container">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">verified</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">經實證為真</span>
+            </span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface mt-gutter-xs">
+              高血壓藥物需穩定服用，不可自行停藥
+            </h3>
+          </header>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+            許多長輩擔心吃血壓藥會傷腎，其實「血壓長期過高」才是造成腎臟病變的主因。配合醫師規律用藥，才能有效保護腎臟與心血管。
+          </p>
+
+          <footer class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <a href="https://www.hpa.gov.tw/" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-gutter-xs min-h-12 px-gutter-md rounded bg-light-secondary-container text-light-on-secondary-container hover:bg-light-surface-variant transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">查看國健署完整衛教</span>
+            </a>
+          </footer>
+        </article>
+      </section>
+
+      <!-- 家庭共查指引 (3 Steps to Check Together Without Friction) -->
+      <section class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">和家人一起看來源（3 步驟）</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">不直接糾錯、不傷和氣，輕鬆完成跨代共查</p>
+        </div>
+
+        <ol class="flex flex-col gap-gutter-sm">
+          <li class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span data-design-text-token="label-md" class="font-label text-label-md">1</span>
+            </span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">先肯定親友分享健康消息的關心</span>
+          </li>
+          <li class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span data-design-text-token="label-md" class="font-label text-label-md">2</span>
+            </span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">傳給子女或點開上方官網「一起看來源」</span>
+          </li>
+          <li class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span data-design-text-token="label-md" class="font-label text-label-md">3</span>
+            </span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">改用大字體善意圖卡，溫和分享正確知識</span>
+          </li>
+        </ol>
+      </section>
+
+    </main>
+
+    <!-- Shared Bottom Navigation -->
+    <nav aria-label="主要功能導覽" class="fixed bottom-0 left-0 right-0 z-40 bg-light-surface-container-lowest border-t border-light-outline-variant">
+      <div class="max-w-md mx-auto grid grid-cols-4 h-20">
+        <a href="../home-hub/HomeHub.html" class="flex flex-col items-center justify-center gap-1 text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">首頁</span>
+        </a>
+        <a href="../paste-check/PasteCheck.html" class="flex flex-col items-center justify-center gap-1 text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">content_paste_search</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">網路查核</span>
+        </a>
+        <a href="../med-check/MedCheck.html" class="flex flex-col items-center justify-center gap-1 text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">medication</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">用藥查詢</span>
+        </a>
+        <a href="../share-card/ShareCard.html" class="flex flex-col items-center justify-center gap-1 text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">share</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">圖文分享</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    const proTips = [
+      '這裡都是政府與專業查核官網，點開就能看！',
+      '和家人一起看來源，比直接糾正更有效喔！',
+      '有慢性病疑問也可以直接問社區藥師！'
+    ];
+    let proTipIdx = 0;
+    function cycleCompanionTip() {
+      proTipIdx = (proTipIdx + 1) % proTips.length;
+      document.getElementById('companionTip').textContent = proTips[proTipIdx];
+    }
+  </script>
+
+
+</body></html>
