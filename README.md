@@ -35,6 +35,11 @@
 ├── .github/
 │   └── workflows/
 │       └── deploy.yml        # GitHub Actions CI 與 GitHub Pages 自動部署流程
+├── public/
+│   ├── icons/                # iOS / Android PWA App 圖示（180 / 192 / 512px）
+│   ├── images/               # 本機壓縮插圖（Logo、吉祥物、專區插圖、藥品與早安圖卡）
+│   ├── manifest.webmanifest  # PWA 安裝設定檔（支援 iOS / Android 主畫面安裝）
+│   └── sw.js                 # Service Worker（快取靜態資源，支援離線載入）
 ├── src/
 │   ├── components/           # 各頁面與共用 UI 元件
 │   ├── data/                 # 範例謠言、常用藥物與官方網站資料
@@ -174,6 +179,17 @@ GitHub Pages 屬於**純靜態網站託管**，因此：
 
 ---
 
+## iOS / Android 手機安裝成 App（PWA）
+
+本專案已支援 **PWA（Progressive Web App）**，學生與長輩無需透過 App Store 或 Google Play，掃描 QR Code 後即可直接安裝到手機桌面，享有全螢幕獨立視窗體驗：
+
+- **iOS（iPhone / iPad）**：使用 **Safari** 開啟網址 → 點擊底部「分享」圖示 → 選擇 **「加入主畫面」** → 點擊「新增」。
+- **Android**：使用 **Chrome** 開啟網址 → 點擊右上角「⋮」選單 → 選擇 **「安裝應用程式」** 或 **「加到主畫面」**。
+
+> **小提醒**：PWA 安裝與離線快取功能需在 `https://` 網址下啟用（GitHub Pages、Render、Zeabur、Cloudflare Tunnel 皆預設提供 HTTPS）。
+
+---
+
 ## 操作紀錄（Changelog）
 
 | 項目 | 內容 |
@@ -183,6 +199,8 @@ GitHub Pages 屬於**純靜態網站託管**，因此：
 | 3. GitHub Actions 部署 | 新增 `.github/workflows/deploy.yml`，整合型別檢查、動態 `VITE_BASE_PATH` 建置、`.nojekyll` 產生與 GitHub Pages 自動部署；同步於 `vite.config.ts` 加入 `base: process.env.VITE_BASE_PATH \|\| '/'`。 |
 | 4. `.gitignore` 強化 | 擴充為完整分類忽略清單，阻擋依賴目錄、建置產物、暫存檔、系統檔、編輯器檔與各式環境變數／私鑰檔案。 |
 | 5. `README.md` 文件 | 記錄專案架構、安裝啟動步驟、指令表、CI/CD 部署設定、靜態/後端差異提醒與本次異動紀錄。 |
+| 6. 補齊本機圖片與最佳化 | 移除失效的 `lh3.googleusercontent.com/aida/...` 暫時連結，重新生成 7 張風格統一的溫馨樂齡插圖並壓縮為輕量 JPEG（共約 483 KB）放入 `public/images/`，改以 `import.meta.env.BASE_URL` 載入，並修正 `ResilientImage` 切換圖片時重置錯誤狀態。 |
+| 7. iOS / Android PWA 支援 | 新增 `public/manifest.webmanifest`、`public/sw.js`、180/192/512px 圖示（`public/icons/`）；補齊 `index.html` 的 iOS/Android meta 標籤、`AppShell` 的 `100dvh` 與 `safe-area-inset` 安全區域適配；順帶修正 `vite.config.ts` 中 `__dirname` 的 Vite 8 警告為 `import.meta.dirname`。 |
 
 ---
 

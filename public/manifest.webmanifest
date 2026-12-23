@@ -1,0 +1,33 @@
+{
+  "name": "康健查核 — AI 樂齡健康守護",
+  "short_name": "康健查核",
+  "description": "為樂齡長輩與家人打造的 AI 健康查核助手：提供網路健康訊息查核、藥袋拍照辨識、官方衛教連結與大字體善意圖卡分享。",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF8F0",
+  "theme_color": "#115237",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["health", "medical", "education"]
+}

@@ -6,21 +6,16 @@ import type {
   VerifiedTopic,
 } from '../types/health';
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 export const STITCH_IMAGES = {
-  brandLogo:
-    'https://lh3.googleusercontent.com/aida/ALJJyrABia61dyKaY0EwUgRP1fUfNlG_DxJhKPl9XMEVT_k1AR-pRLDuwsulB9Zgy5jKXHrB4hg2PLcELZhC0jRWqUoo79cHnBn0wU3riZiXz_nTH9FSi-9AU5_iJ3SWJNz0KpGl58Il_sNRx-pqGbi6HtYm5Qz3ryUb4yIscM07inGaIGlTKGt0uCFeb_ScfUE8q4T_qAOX2RCt206DnPA6ZJAb_DK2-EXW1TcxbFN6vGpNDBZG',
-  chibiMascot:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCgO-rLC4eN6IzrWoF-fxepewu3MNoyRsBT-kU8ZsN2Ft_49BVm2wtgLJ7U2ivwPyZmCPU0iWVbzPjruT97lX4f_1wbQZWge-oPpSTeTdHgx3QEYmq68KxbkjcnKsDFd3JEQPFNO325F55GC5bh2SDfqiJlOzKl8vDqvHps4oFH3gpxECxcSf0Z7_W1UqRzZzhCt2gUbSFS0uPSGSOagNAo_JmhnxZgp4Ozfazy6S7AlN_T-9Miy5je_P4',
-  zoneProDatabase:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBe3gbG6covhvS1OqbSSTUDhSgFs-CikPG4IUu8GyH1VB-tHH8JHN-ksPbgOpnhyL47Uo20eH3I61AlicyidW_qiVYVgzB9CmlreVu_C-ICTEwB5FPohL3oRepijQIJNagRG5_22vTGdV7z69cQHZi-fqhh4k2FGHCriOXpojmOGDntKameqb4IIxb7gDoHWUczaJnVYBEVyOL6z-iPlE5qTQ-PLUsbCrewKwUT5JRrr3WrAqlQxqtA3x4Y',
-  zonePasteCheck:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBTvSFBiA-95b7b3zbyKYUARB76GrFvJb9EZA-N1UHS7y9mg7oQVGM0X5bIjv4Wr4wTbeRXXUktXp8w_1yZzegjZ7X5ezNwYmWz24LThyvkQcUAhQlu-Y69TGVylVHXSXuvdaTRaGIaAESKVsvwgzUasAKF0cpujQsBxq8oFN1-gxl_PPp_SIJC-1UdkDQ7V8qIfnHC_siJuoGlljjrwymGv_9WcU1_2HRHCHW1IPI9eTXInPGbQSkEZg',
-  medGuidePouch:
-    'https://lh3.googleusercontent.com/aida/ALJJyrATvNaJbbhyD57N0q9TCOpw8-7lpgYyy8RNgKwe9jgbfYaDgC987chwKp-xgc-BIWm06VN2SkVVVqquml-78r8rVcIkB_iciKyAF4QQxF7Syt91Hw4jl9PVaSu9muRXbBuskKE3Mat2wuQRkKJic8AJvhXn-grCPuT4PGHreFukVPo2hq83TbBTPp9hY8DZ4NbwAlF0a78es8EbnlL9F8c5fR2S8yIRXALWLdwPVzz7XbRWlt8KYoCisw',
-  medPillNorvasc:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBBFdaUdQvNdtZXJF9o8-trern4wDGl48cuhjNTkBv1wwHEd1Zb19SBcheSTCXSmLWkmV-qqV38BrLwcCtX56Z2UsbnJ_zIJzY550mXaFb4hApQ20zvUNo5Se7bKpCNKrFglYX7qeRFgtjsHY5Ut8e7CbVdszjJI0GiieIIFHWxclAJYFKYNQXpALvzy23F4v9BIgsQ0YtMJuclpI6FTDw4AqAjgGOprIAOAWj9q0zxnPd7oQAzee5L8r0',
-  healthCardMorning:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCsdxUQENXWBOMttI4vf-xCzjMfe4rbu2OzZmH4nOoVb_jCFSNLrT2lLKHB_VW_Ueqk2ylb3ABY9d6uw2Tec0aF1TRE0226c8AeB7-YmI1a8ymJIFz5Td6FKOSoy0brOIcqCwdkpbyGCQajzNUioXTeMhw84eI1Jouqh80P7VoSvLnBPr1axjPs9jhZX8PHvXeu5N4H5LfY-SklWSQLLRK-XgSHGb6K0FV-9WXHqrVU7Py8GHWG1XJQwNTuvFA',
+  brandLogo: `${BASE_URL}images/brand-logo.jpg`,
+  chibiMascot: `${BASE_URL}images/chibi-mascot.jpg`,
+  zoneProDatabase: `${BASE_URL}images/zone-pro-database.jpg`,
+  zonePasteCheck: `${BASE_URL}images/zone-paste-check.jpg`,
+  medGuidePouch: `${BASE_URL}images/med-guide-pouch.jpg`,
+  medPillNorvasc: `${BASE_URL}images/med-pill-norvasc.jpg`,
+  healthCardMorning: `${BASE_URL}images/health-card-morning.jpg`,
 };
 
 export const HOME_TIPS = [

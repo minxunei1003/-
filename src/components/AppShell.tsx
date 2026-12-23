@@ -34,9 +34,9 @@ export function AppShell({
   children,
 }: AppShellProps) {
   return (
-    <div className="min-h-screen w-full bg-light-surface text-light-on-surface flex flex-col">
+    <div className="min-h-[100dvh] w-full bg-light-surface text-light-on-surface flex flex-col">
       {/* Shared Top Header */}
-      <header className="sticky top-0 z-30 bg-light-surface/95 backdrop-blur-sm border-b border-light-outline-variant">
+      <header className="sticky top-0 z-30 bg-light-surface/95 backdrop-blur-sm border-b border-light-outline-variant pt-[env(safe-area-inset-top)]">
         <div className="w-full max-w-md md:max-w-3xl lg:max-w-5xl mx-auto px-page-margin py-3 flex items-center justify-between gap-4">
           <button
             type="button"
@@ -104,14 +104,14 @@ export function AppShell({
       </header>
 
       {/* Main Content */}
-      <main className="flex-1 w-full max-w-md md:max-w-3xl lg:max-w-5xl mx-auto px-page-margin pt-gutter-xl pb-24 lg:pb-12 flex flex-col gap-gutter-xl">
+      <main className="flex-1 w-full max-w-md md:max-w-3xl lg:max-w-5xl mx-auto px-page-margin pt-gutter-xl pb-[calc(6rem+env(safe-area-inset-bottom))] lg:pb-12 flex flex-col gap-gutter-xl">
         {children}
       </main>
 
       {/* Shared Bottom Navigation (Mobile & Tablet) */}
       <nav
         aria-label="主要功能導覽"
-        className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-light-surface-container-lowest/95 backdrop-blur-sm border-t border-light-outline-variant"
+        className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-light-surface-container-lowest/95 backdrop-blur-sm border-t border-light-outline-variant pb-[env(safe-area-inset-bottom)]"
       >
         <div className="max-w-md md:max-w-3xl mx-auto grid grid-cols-4 h-[68px]">
           {MOBILE_BOTTOM_TABS.map((tab) => {
