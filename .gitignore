@@ -1,8 +1,99 @@
+# ========================================
+# Dependencies & Package Managers
+# ========================================
 node_modules/
-build/
+.pnp
+.pnp.*
+.npm/
+.pnpm-store/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# ========================================
+# Build Outputs & Caches
+# ========================================
 dist/
-coverage/
-.DS_Store
-*.log
-.env*
+dist-ssr/
+build/
+server.js
+.vite/
+.cache/
+.turbo/
+*.tsbuildinfo
+
+# ========================================
+# Environment Variables & Secrets (隱私檔 / 金鑰)
+# ========================================
+.env
+.env.*
+*.env
 !.env.example
+!.env.template
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+secrets/
+*.secret
+service-account*.json
+credentials*.json
+
+# ========================================
+# Logs & Debug Files
+# ========================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ========================================
+# Testing & Coverage
+# ========================================
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+
+# ========================================
+# Temporary & Backup Files (暫存檔)
+# ========================================
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# ========================================
+# OS & System Files
+# ========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ========================================
+# IDE / Editor Settings
+# ========================================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.local
